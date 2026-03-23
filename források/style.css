@@ -1,0 +1,41 @@
+body{
+    background-color: #9CEE59;
+    color: black;
+}
+a{
+    color: #999999;
+}
+.table1{
+    width: 980px;
+    border: 0;
+    border-spacing: 0;
+    margin: auto;
+    background-color: #509050;
+}
+.table2{
+    width: 940px;
+    border: 0;
+    margin: auto;
+    background-color: white;
+    border-spacing: 1pt;
+}
+th, td{
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+#paddingtd{
+    padding-bottom: 20px;
+}
+#sor2{
+    height: 40pt;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+#gyomlalas{
+    float: right;
+    margin-left: 5pt; 
+    margin-right: 5pt; 
+    border: 1pt solid black;
+}
